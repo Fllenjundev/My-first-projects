@@ -3,4 +3,6 @@
 ### This repository includes old and new projects that use languages like:
 - Python
 - C
--- potentially Java
+- potentially Java
+  - using Maven application format
+-C++ for gaming
