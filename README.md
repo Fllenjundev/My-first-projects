@@ -9,4 +9,4 @@
 
 `print("Hello user")`
 
-My <font color="red">favorite</font> [website](https://www.youtube.com)
+My <span style="color: red">favorite</span> [website](https://www.youtube.com)
