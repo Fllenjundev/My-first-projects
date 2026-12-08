@@ -5,4 +5,4 @@
 - C
 - potentially Java
   - using Maven application format
--C++ for gaming
+- C++ for gaming
