@@ -8,4 +8,5 @@
 - **C++ for gaming applications**
 
 `print("Hello user")`
-My favorite [website](www.youtube.com)
+
+My favorite [website](https://www.youtube.com)
